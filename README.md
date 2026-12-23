@@ -12,9 +12,9 @@ openFruit sequences up to 16 drum or sample tracks across four 16-step pattern p
 
 Song mode arranges four sections (`Section 1` to `Section 4`), each assigned to a pattern page and a length of 1 to 32 bars. Enabling `Fill` plays page `D` during the final bar of that section, and `Follow` tracks the active pattern on screen.
 
-Each track provides 4-voice polyphony with anti-aliased pitch-shifted playback (forward or reverse), high-pass and low-pass filters, drive, and an ADSR amplitude envelope. Per-step editing supports velocity, pitch offset (-24 to +24 semitones), probability, 1 to 8 ratchets, timing offset, sample start and end points, reverse playback, and choke groups. Global controls cover swing, periodic accent, humanize, master level, and output trim (-24.0 to +12.0 dB), with 0 samples of reported latency.
+Each track provides 4-voice polyphony with anti-aliased pitch-shifted playback (forward or reverse), per-track key tuning and MIDI root note tracking, high-pass and low-pass filters, drive, and an ADSR amplitude envelope. Per-step editing supports velocity, pitch offset (-24 to +24 semitones), probability, 1 to 8 ratchets, timing offset, sample start and end points, reverse playback, and choke groups. Global controls cover swing, periodic accent, humanize, master level, and output trim (-24.0 to +12.0 dB), with 0 samples of reported latency.
 
-The plugin includes the 16-sound synthesized Citrus kit and 5 factory presets (`Citrus`, `Blank`, `Syncopated Hats`, `Halftime`, `Tom Fill`). The sample browser reads WAV/BWF, AIFF/AIFC, MP3, FLAC, Ogg Vorbis, and OS-supported formats, estimates sample pitch and length, and auditions files live via Autoplay, Preview, or incoming MIDI on the track's channel. Saved DAW sessions embed loaded user samples as FLAC data.
+The plugin includes the 16-sound synthesized Citrus kit and 5 factory presets (`Citrus`, `Blank`, `Syncopated Hats`, `Halftime`, `Tom Fill`). The sample browser reads WAV/BWF, AIFF/AIFC, MP3, FLAC, Ogg Vorbis, and OS-supported formats, estimates sample pitch and length, filters by root tone, and auditions files live via Autoplay, Preview, or incoming MIDI on the track's channel. Saved DAW sessions embed loaded user samples as FLAC data.
 
 Workflow tools include Undo/Redo, A/B compare (`A>B`, `B>A`), four dark editor themes (`Cyberpunk Neon`, `Fruity Classic`, `Synthwave Outrun`, `Acid Matrix`), searchable user presets with favorites under `Documents/Alan Marcero/openFruit/Presets`, right-click `Lock Param`, and right-click MIDI CC (0-127) assignment.
 
@@ -46,6 +46,7 @@ Install with [OpenVST Manager](https://github.com/alanmarcero/alan-m-OpenVSTMana
 For manual installation on Windows x64, download `openFruit-Windows.zip` from the [latest GitHub Release](https://github.com/alanmarcero/openFruit-releases/releases/latest), extract it, and copy the formats you use into standard system plugin directories:
 
 - VST3 (`openFruit.vst3`): `C:\Program Files\Common Files\VST3`
+- CLAP (`openFruit.clap`): `C:\Program Files\Common Files\CLAP`
 - LV2 (`openFruit.lv2`): `C:\Program Files\Common Files\LV2`
 - Standalone (`openFruit.exe`): run from any folder
 
