@@ -8,7 +8,7 @@ A 16-track drum sampler and step sequencer plugin with four 16-step pattern page
 
 ## Features
 
-openFruit sequences up to 16 drum or sample tracks across four 16-step pattern pages (`A`, `B`, `C`, `D`). Press `Play` to arm host transport sync or run on the internal clock in standalone mode. Track count switches between 4, 8, 12, and 16 lanes, and a `Mix` toggle swaps the step grid for per-track level and pan controls.
+openFruit sequences up to 16 drum or sample tracks across four 16-step pattern pages (`A`, `B`, `C`, `D`). Press `Play` to arm host transport sync or run on the internal clock in standalone mode. Track count switches between 4, 8, 12, and 16 lanes, and each lane in the channel rack shows mute, solo, level, and pan next to its 16 pads.
 
 Song mode arranges four sections (`Section 1` to `Section 4`), each assigned to a pattern page and a length of 1 to 32 bars. Enabling `Fill` plays page `D` during the final bar of that section, and `Follow` tracks the active pattern on screen.
 
@@ -31,9 +31,9 @@ Song mode arrangement bar with four sections and pattern fill controls:
 
 ![openFruit Song mode](assets/openFruit-song-mode-screenshot.png)
 
-Per-track voice settings panel showing MIDI channel, step rate, mix, drive, filters, and ADSR controls:
+The Step tab editing a ratcheted, tuned and trimmed step:
 
-![openFruit voice settings](assets/openFruit-track-settings-screenshot.png)
+![openFruit step editor](assets/openFruit-step-editor-screenshot.png)
 
 Sample library browser with pitch estimation, duration readout, search, and live auditioning:
 
