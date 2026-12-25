@@ -39,6 +39,13 @@ Sample library browser with pitch estimation, duration readout, search, and live
 
 ![openFruit sample library](assets/openFruit-browser-screenshot.png)
 
+The four editor themes (`Cyberpunk Neon`, `Fruity Classic`, `Synthwave Outrun`, `Acid Matrix`):
+
+![Cyberpunk Neon](assets/openFruit-theme-0.png)
+![Fruity Classic](assets/openFruit-theme-1.png)
+![Synthwave Outrun](assets/openFruit-theme-2.png)
+![Acid Matrix](assets/openFruit-theme-3.png)
+
 ## Installation
 
 Install with [OpenVST Manager](https://github.com/alanmarcero/alan-m-OpenVSTManager-releases/releases/latest) (recommended) to download and place plugin binaries automatically.
